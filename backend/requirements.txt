@@ -12,6 +12,9 @@ pydantic==2.14.4
 pydantic-settings==2.16.4
 pydantic_core==2.50.5
 PyMySQL==1.2.4
+bcrypt==5.0.0
+python-jose==3.5.0
+python-multipart==0.0.20
 python-dotenv==1.2.4
 SQLAlchemy==2.1.10
 starlette==1.10.0
