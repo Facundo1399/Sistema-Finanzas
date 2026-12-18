@@ -8,7 +8,7 @@ from pydantic import (
     BaseModel,
     ConfigDict,
     EmailStr,
-    Field,
+    Field
 )
 
 from models.usuarios import RolUsuario
