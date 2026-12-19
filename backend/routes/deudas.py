@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 
 from database import get_db
 from models.deudas import Deuda
-from models.pagos_deudas import PagoDeuda
+from models.pagos_deudas import PagosDeudas
 from models.usuarios import Usuario
 from schemas.deudas import DeudaCreate, DeudaResponse, DeudaUpdate
 from security.dependencies import get_current_user
@@ -27,8 +27,8 @@ def _error_integridad_http() -> HTTPException:
 
 def _tiene_pagos(db: Session, deuda_id: int) -> bool:
     return (
-        db.query(PagoDeuda.id)
-        .filter(PagoDeuda.deuda_id == deuda_id)
+        db.query(PagosDeudas.id)
+        .filter(PagosDeudas.deuda_id == deuda_id)
         .first()
         is not None
     )
